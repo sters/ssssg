@@ -1,6 +1,6 @@
 module github.com/sters/ssssg
 
-go 1.25
+go 1.25.0
 
 tool github.com/golangci/golangci-lint/cmd/golangci-lint
 
@@ -8,7 +8,7 @@ require (
 	github.com/goccy/go-yaml v1.19.2
 	github.com/spf13/cobra v1.9.1
 	golang.org/x/image v0.35.0
-	golang.org/x/sync v0.19.0
+	golang.org/x/sync v0.20.0
 )
 
 require (
